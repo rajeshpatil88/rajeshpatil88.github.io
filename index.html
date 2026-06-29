@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rajesh Patil — AI/ML Engineer</title>
+<meta name="description" content="Rajesh Patil — AI/ML Engineer building production-grade generative AI: LLM automation, agentic systems, and the governance layers that make them safe to ship." />
+<meta name="author" content="Rajesh Patil" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Rajesh Patil — AI/ML Engineer" />
+<meta property="og:description" content="Production generative AI · agentic systems · AI governance & security." />
+<meta property="og:type" content="website" />
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ░░ NAV ░░ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Rajesh Patil — home">
+      <span class="brand__mark">RP</span>
+      <span class="brand__name">Rajesh Patil</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <a class="btn btn--ghost nav__resume" href="Rajesh_Patil_Resume.pdf" target="_blank" rel="noopener">résumé</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ░░ HERO ░░ -->
+<section class="hero" id="top">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <p class="status reveal" data-d="0">
+      <span class="status__dot"></span>
+      <span class="status__text">open to AI / ML engineering roles</span>
+    </p>
+
+    <h1 class="hero__name reveal" data-d="1">Rajesh<br />Patil</h1>
+
+    <p class="hero__role reveal" data-d="2">AI / ML Engineer</p>
+
+    <p class="hero__lede reveal" data-d="3">
+      I build production-grade generative AI — LLM-driven automation, agentic
+      workflows, and the <em>governance and security layers</em> that let
+      enterprises ship these models safely.
+    </p>
+
+    <div class="hero__cta reveal" data-d="4">
+      <a class="btn btn--solid" href="Rajesh_Patil_Resume.pdf" target="_blank" rel="noopener">
+        View résumé
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13h10M8 2v8m0 0L4.5 6.5M8 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="btn btn--ghost" href="mailto:rajeshpatil6981@gmail.com">Email</a>
+      <a class="btn btn--ghost" href="https://github.com/rajeshpatil" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn--ghost" href="https://linkedin.com/in/rajeshpatil" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+
+    <dl class="spec reveal" data-d="5" aria-label="Quick facts">
+      <div class="spec__cell"><dt>exp</dt><dd>5+ yrs</dd></div>
+      <div class="spec__cell"><dt>stack</dt><dd>Python · LLMs</dd></div>
+      <div class="spec__cell"><dt>focus</dt><dd>GenAI · Agents · Governance</dd></div>
+      <div class="spec__cell"><dt>loc</dt><dd>Hyderabad, IN</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ░░ ABOUT ░░ -->
+<section class="section" id="about">
+  <div class="container">
+    <p class="eyebrow"><span>//</span> about</p>
+    <div class="about">
+      <p class="about__text">
+        I'm an AI/ML engineer with 5+ years turning research-grade ideas into
+        systems that run in production. My recent work centers on generative AI:
+        LLM automation, retrieval-augmented architectures, agentic orchestration,
+        and the governance controls — PII detection, guardrails, compliance — that
+        make enterprise adoption defensible rather than risky.
+      </p>
+      <div class="focus">
+        <article class="focus__card">
+          <h3>Generative AI &amp; LLMs</h3>
+          <p>RAG systems, voice AI, and LLM-driven automation that replaces manual workflows.</p>
+        </article>
+        <article class="focus__card">
+          <h3>Agentic Systems</h3>
+          <p>Orchestration, tool and function calling, and stateful multi-agent workflows.</p>
+        </article>
+        <article class="focus__card">
+          <h3>AI Governance &amp; Security</h3>
+          <p>PII masking, guardrails, and compliance layers between apps and model providers.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ EXPERIENCE ░░ -->
+<section class="section" id="experience">
+  <div class="container">
+    <p class="eyebrow"><span>//</span> experience</p>
+    <ol class="timeline">
+
+      <li class="tl">
+        <div class="tl__head">
+          <h3 class="tl__role">Senior AI Developer</h3>
+          <span class="tl__date">Sep 2024 — Present</span>
+        </div>
+        <p class="tl__org">Bilvantis Technologies · Hyderabad, India</p>
+        <ul class="tl__points">
+          <li>Built an AI governance &amp; security gateway that intercepts LLM API traffic for real-time PII detection and masking (Presidio + custom regex), mapped to UAE frameworks — PDPL, DIFC, ADGM, NESA.</li>
+          <li>Led <strong>P2X</strong>, a GenAI Informatica-to-cloud migration platform; the LLM transformation engine hit 95%+ accuracy and cut migration effort by 70%.</li>
+          <li>Built agentic workflows with LangChain / LangGraph — tool calling, stateful orchestration, autonomous task decomposition.</li>
+          <li>Shipped an agentic voice assistant (Whisper + GPT + RAG), improving first-call resolution by 35%.</li>
+        </ul>
+      </li>
+
+      <li class="tl">
+        <div class="tl__head">
+          <h3 class="tl__role">Data Engineer</h3>
+          <span class="tl__date">Aug 2023 — Sep 2024</span>
+        </div>
+        <p class="tl__org">Sail Analytics · Bengaluru, India</p>
+        <ul class="tl__points">
+          <li>Built real-time ML feature pipelines processing 100K+ documents daily (Kafka, Redis) with sub-second access.</li>
+          <li>Shipped RAG data products (LangChain, Pinecone) and MLflow-based lifecycle management for reproducible deployment.</li>
+          <li>Engineered AWS pipelines handling 10TB+ daily with fault tolerance and cost optimization.</li>
+        </ul>
+      </li>
+
+      <li class="tl">
+        <div class="tl__head">
+          <h3 class="tl__role">Machine Learning Engineer</h3>
+          <span class="tl__date">Oct 2022 — Apr 2023</span>
+        </div>
+        <p class="tl__org">upGrad INSOFE · Hyderabad, India</p>
+        <ul class="tl__points">
+          <li>Trained 200+ professionals in ML, Generative AI, and cloud-based AI deployment.</li>
+          <li>Led R&amp;D on LLM adaptation and NLP evaluation; converted 3 PoCs into full production systems.</li>
+        </ul>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+<!-- ░░ PROJECTS ░░ -->
+<section class="section" id="projects">
+  <div class="container">
+    <p class="eyebrow"><span>//</span> selected projects</p>
+    <div class="projects">
+
+      <article class="proj">
+        <div class="proj__top">
+          <span class="proj__idx">P·01</span>
+          <span class="proj__tag proj__tag--signal">governance</span>
+        </div>
+        <h3 class="proj__title">AI Governance &amp; Security Layer</h3>
+        <p class="proj__desc">A middleware gateway intercepting outbound LLM calls to detect and mask PII before it leaves the perimeter — policy enforcement mapped to UAE data-protection regulation, with audit logging.</p>
+        <ul class="proj__stack"><li>Python</li><li>Presidio</li><li>FastAPI</li><li>LLM APIs</li><li>Regex</li></ul>
+      </article>
+
+      <article class="proj">
+        <div class="proj__top">
+          <span class="proj__idx">P·02</span>
+          <span class="proj__tag">generative ai</span>
+        </div>
+        <h3 class="proj__title">P2X — Migration Platform</h3>
+        <p class="proj__desc">Enterprise Informatica-to-cloud migration powered by an LLM code-understanding engine. Zero data loss, 95%+ transformation accuracy, infra costs down 60%.</p>
+        <ul class="proj__stack"><li>Python</li><li>LangChain</li><li>GPT-4</li><li>Informatica</li><li>PostgreSQL</li></ul>
+      </article>
+
+      <article class="proj">
+        <div class="proj__top">
+          <span class="proj__idx">P·03</span>
+          <span class="proj__tag">voice ai</span>
+        </div>
+        <h3 class="proj__title">Voice AI for Call Centers</h3>
+        <p class="proj__desc">A voice-enabled conversational agent with intent detection, contextual reasoning, and knowledge-grounded answers — lifting resolution efficiency by 35%.</p>
+        <ul class="proj__stack"><li>Python</li><li>Whisper</li><li>GPT-4</li><li>LangChain</li><li>Redis</li></ul>
+      </article>
+
+      <article class="proj">
+        <div class="proj__top">
+          <span class="proj__idx">P·04</span>
+          <span class="proj__tag">ml</span>
+        </div>
+        <h3 class="proj__title">Predictive Modeling Suite</h3>
+        <p class="proj__desc">Regression for used-car pricing and multi-product classification for insurance cross-sell (+28% conversion) — explainable, MLflow-tracked, business-measured.</p>
+        <ul class="proj__stack"><li>Databricks ML</li><li>scikit-learn</li><li>Pandas</li><li>SQL</li></ul>
+      </article>
+
+      <article class="proj">
+        <div class="proj__top">
+          <span class="proj__idx">P·05</span>
+          <span class="proj__tag">rag</span>
+        </div>
+        <h3 class="proj__title">Document Query System</h3>
+        <p class="proj__desc">A RAG-based enterprise search platform answering natural-language queries across large repositories at 90% accuracy via tuned embeddings, vector search, and caching.</p>
+        <ul class="proj__stack"><li>Python</li><li>LangChain</li><li>Milvus</li><li>FastAPI</li><li>Docker</li><li>K8s</li></ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ░░ SKILLS ░░ -->
+<section class="section" id="skills">
+  <div class="container">
+    <p class="eyebrow"><span>//</span> capabilities</p>
+    <div class="skills">
+
+      <div class="skillset">
+        <h3>Generative AI &amp; LLMs</h3>
+        <ul><li>GPT-4</li><li>Llama</li><li>Claude</li><li>LangChain</li><li>RAG</li><li>Voice AI</li><li>Prompt Engineering</li></ul>
+      </div>
+
+      <div class="skillset">
+        <h3>Agentic AI &amp; Orchestration</h3>
+        <ul><li>LangGraph</li><li>Agent Orchestration</li><li>Multi-Agent Systems</li><li>Tool / Function Calling</li><li>ReAct</li><li>MCP</li></ul>
+      </div>
+
+      <div class="skillset">
+        <h3>AI Governance &amp; Security</h3>
+        <ul><li>PII Detection &amp; Masking</li><li>Presidio</li><li>LLM Guardrails</li><li>DLP</li><li>Compliance (PDPL · DIFC · ADGM · NESA)</li><li>Audit Logging</li></ul>
+      </div>
+
+      <div class="skillset">
+        <h3>ML &amp; Deep Learning</h3>
+        <ul><li>Regression</li><li>Classification</li><li>Anomaly Detection</li><li>Time-Series Forecasting</li><li>PyTorch</li><li>TensorFlow</li><li>Transformers</li></ul>
+      </div>
+
+      <div class="skillset">
+        <h3>Data &amp; MLOps</h3>
+        <ul><li>Databricks</li><li>Spark</li><li>Airflow</li><li>Kafka</li><li>MLflow</li><li>Kubeflow</li><li>CI/CD</li></ul>
+      </div>
+
+      <div class="skillset">
+        <h3>Cloud &amp; Infrastructure</h3>
+        <ul><li>AWS</li><li>Azure AI</li><li>GCP Vertex AI</li><li>Docker</li><li>Kubernetes</li></ul>
+      </div>
+
+      <div class="skillset">
+        <h3>Databases &amp; Vector Stores</h3>
+        <ul><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Milvus</li><li>Pinecone</li><li>Snowflake</li><li>BigQuery</li></ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ░░ EDUCATION ░░ -->
+<section class="section section--tight" id="education">
+  <div class="container">
+    <p class="eyebrow"><span>//</span> education</p>
+    <div class="edu">
+      <div class="edu__row">
+        <div>
+          <h3>PGP, Computational Data Science</h3>
+          <p>Case Western Reserve University (with INSOFE) · Hyderabad, India</p>
+        </div>
+        <span class="edu__year">2022</span>
+      </div>
+      <div class="edu__row">
+        <div>
+          <h3>B.E., Mechanical Engineering</h3>
+          <p>Appa Institute of Engineering &amp; Technology · Gulbarga, India</p>
+        </div>
+        <span class="edu__year">2021</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ CONTACT ░░ -->
+<section class="contact" id="contact">
+  <div class="container contact__inner">
+    <p class="eyebrow"><span>//</span> contact</p>
+    <h2 class="contact__headline">Let's build something<br />worth shipping.</h2>
+    <p class="contact__sub">Open to AI/ML engineering roles and serious collaborations.</p>
+    <div class="contact__links">
+      <a class="btn btn--solid" href="mailto:rajeshpatil6981@gmail.com">rajeshpatil6981@gmail.com</a>
+      <a class="btn btn--ghost" href="https://github.com/rajeshpatil" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn--ghost" href="https://linkedin.com/in/rajeshpatil" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <span>© <span id="year"></span> Rajesh Patil</span>
+    <span class="foot__meta">Built with plain HTML · CSS · JS</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
