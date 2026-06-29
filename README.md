@@ -13,22 +13,22 @@ A single-page portfolio site. Plain HTML, CSS, and JavaScript — no framework, 
 | `Rajesh_Patil_Resume.pdf` | Linked from the "View résumé" buttons |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is (no Jekyll processing) |
 
-## Deploy to `rajeshpatil.github.io`
+## Deploy to `rajeshpatil88.github.io`
 
 This is a GitHub Pages **user site**, so the repo name has to match your username exactly.
 
-1. Create a new repo named **`rajeshpatil.github.io`** (replace with your real GitHub username if different).
+1. Create a new repo named **`rajeshpatil88.github.io`** — the repo name must match your GitHub username exactly.
 2. Upload every file in this folder to the **root** of that repo (not inside a subfolder). Easiest path: drag them all into the GitHub "upload files" page, or:
    ```bash
    git init
    git add .
    git commit -m "portfolio"
    git branch -M main
-   git remote add origin https://github.com/rajeshpatil/rajeshpatil.github.io.git
+   git remote add origin https://github.com/rajeshpatil88/rajeshpatil88.github.io.git
    git push -u origin main
    ```
 3. In the repo, go to **Settings → Pages**. Under "Build and deployment", set **Source = Deploy from a branch**, branch **main**, folder **/ (root)**. Save.
-4. Wait ~1 minute, then open **https://rajeshpatil.github.io** — your site is live.
+4. Wait ~1 minute, then open **https://rajeshpatil88.github.io** — your site is live.
 
 ## Editing
 
